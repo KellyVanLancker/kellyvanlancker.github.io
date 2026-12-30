@@ -1,0 +1,230 @@
+# All papers, newest first. The papers page and the home page are built from this list.
+#
+# To add a paper, copy one block, paste it at the top and change the text.
+#   section   the heading it appears under (normally the year, in quotes)
+#   doi       only the part after https://doi.org/ (leave the line out if there is none)
+#   preprint  link to arXiv (optional)
+#   note      a short remark, such as "Discussion paper" (optional)
+#   topics    one or more of: Covariate adjustment, Adaptive designs, Estimands,
+#             Variable selection, Time-to-event, Applied and education
+
+- title: "Building a culture of causality: integrating causal thinking into health science education"
+  authors: "Louise Poppe, Annick De Paepe, Johan Steen, Tom Loeys, Kelly Van Lancker, … & Jelle Van Cauwenberg"
+  journal: "Journal of Epidemiology and Community Health"
+  year: 2026
+  section: "2026"
+  topics: [Applied and education]
+
+- title: "Practical considerations when using the covariate-adjusted log-rank test for the analysis of time-to-event endpoints in oncology trials"
+  authors: "Daniel Backenroth, Sanne Roels, Shiva Dibaj, Ting Ye, Fredrik Öhrn & Kelly Van Lancker"
+  journal: "Biometrics"
+  year: 2026
+  section: "2026"
+  doi: "10.1093/biomtc/ujag109"
+  topics: [Covariate adjustment, Time-to-event]
+
+- title: "Discussion on ‘Nonparanormal Adjusted Marginal Inference’ by Susanne Dandl and Torsten Hothorn"
+  authors: "Kelly Van Lancker & Oliver Dukes"
+  journal: "Biometrics"
+  year: 2026
+  section: "2026"
+  doi: "10.1093/biomtc/ujag067"
+  topics: [Covariate adjustment]
+
+- title: "Adaptive Trial Design and Interim Decision Making Using Incomplete Longitudinal Measurements: Methods and Application to Myasthenia Gravis"
+  authors: "Kush Kapur, Fien Gistelinck, An Vandebosch & Kelly Van Lancker"
+  journal: "Clinical Trials"
+  year: 2026
+  section: "2026"
+  doi: "10.1177/17407745261438128"
+  topics: [Adaptive designs]
+
+- title: "Statistical Analysis Under the Estimand Framework: Covariate Adjustment"
+  authors: "Kelly Van Lancker, Marlena Bannick & Ting Ye"
+  journal: "Estimands in Clinical Trials: A Practical Guide"
+  year: 2026
+  section: "2026"
+  note: "Book chapter, Springer"
+  link: "https://doi.org/10.1007/978-3-032-02192-2"
+  link_label: "Book"
+  topics: [Covariate adjustment, Estimands]
+
+- title: "Automated, efficient and model-free inference for randomized clinical trials via data-driven covariate adjustment"
+  authors: "Kelly Van Lancker, Iván Díaz & Stijn Vansteelandt"
+  section: "Under review"
+  note: "Under review"
+  preprint: "https://arxiv.org/abs/2404.11150"
+  topics: [Covariate adjustment, Variable selection]
+
+- title: "On the uncertainty of final sample sizes in sequential monitoring designs"
+  authors: "Ole Schacht, Tom Loeys, Beatrijs Moerkerke & Kelly Van Lancker"
+  section: "Under review"
+  note: "Under review"
+  topics: [Adaptive designs]
+
+- title: "Analyzing multi-center randomized trials with covariate adjustment while accounting for clustering"
+  authors: "Muluneh Alene, Stijn Vansteelandt & Kelly Van Lancker"
+  section: "Under review"
+  note: "Under review"
+  preprint: "https://arxiv.org/abs/2504.12760"
+  topics: [Covariate adjustment]
+
+- title: "Weakening assumptions in the evaluation of treatment effects in longitudinal randomized trials with truncation by death or other intercurrent events"
+  authors: "Georgi Baklicharov, Kelly Van Lancker & Stijn Vansteelandt"
+  section: "Under review"
+  note: "Under review"
+  preprint: "https://arxiv.org/abs/2509.10067"
+  topics: [Estimands]
+
+- title: "Rejoinder to the Discussion on ‘Chasing Shadows: How Implausible Assumptions Skew Our Understanding of Causal Estimands’"
+  authors: "Stijn Vansteelandt & Kelly Van Lancker"
+  journal: "Statistics in Biopharmaceutical Research"
+  year: 2025
+  section: "2025"
+  doi: "10.1080/19466315.2025.2539002"
+  topics: [Estimands]
+
+- title: "Chasing Shadows: How Implausible Assumptions Skew Our Understanding of Causal Estimands"
+  authors: "Stijn Vansteelandt & Kelly Van Lancker"
+  journal: "Statistics in Biopharmaceutical Research"
+  year: 2025
+  section: "2025"
+  note: "Discussion paper"
+  doi: "10.1080/19466315.2024.2421753"
+  preprint: "https://arxiv.org/abs/2409.11162"
+  topics: [Estimands]
+
+- title: "Combining Covariate Adjustment with Group Sequential, Information Adaptive Designs to Improve Randomized Trial Efficiency"
+  authors: "Kelly Van Lancker, Joshua Betz & Michael Rosenblum"
+  journal: "Biometrics"
+  year: 2025
+  section: "2025"
+  doi: "10.1093/biomtc/ujaf020"
+  preprint: "https://arxiv.org/abs/2201.12921"
+  topics: [Covariate adjustment, Adaptive designs]
+
+- title: "Response to Harrell’s commentary on ‘Covariate Adjustment in Randomized Controlled Trials: General Concepts and Practical Considerations’"
+  authors: "Kelly Van Lancker, Frank Bretz & Oliver Dukes"
+  journal: "Clinical Trials"
+  year: 2024
+  section: "2024"
+  link: "https://pubmed.ncbi.nlm.nih.gov/38825839/"
+  link_label: "PubMed"
+  topics: [Covariate adjustment]
+
+- title: "Covariate Adjustment in Randomized Controlled Trials: General Concepts and Practical Considerations"
+  authors: "Kelly Van Lancker, Frank Bretz & Oliver Dukes"
+  journal: "Clinical Trials"
+  year: 2024
+  section: "2024"
+  note: "Discussion paper"
+  doi: "10.1177/17407745241251568"
+  preprint: "https://arxiv.org/abs/2306.05823"
+  topics: [Covariate adjustment]
+
+- title: "Clinical trials impacted by COVID-19: Coping with Information Loss and the Use of Auxiliary Sources of Data"
+  authors: "Silvia Calderazzo, Sergey Tarima, Carissa Reid, Nancy Flournoy, Tim Friede, Nancy Geller, James Rosenberger, Nigel Stallard, Moreno Ursino, Marc Vandemeulebroecke, Kelly Van Lancker & Sarah Zohar"
+  journal: "Statistics in Biopharmaceutical Research"
+  year: 2023
+  section: "2023"
+  doi: "10.1080/19466315.2023.2211023"
+  topics: [Adaptive designs]
+
+- title: "Ensuring valid inference for conditional causal hazard ratios after variable selection"
+  authors: "Kelly Van Lancker, Oliver Dukes & Stijn Vansteelandt"
+  journal: "Biometrics"
+  year: 2023
+  section: "2023"
+  doi: "10.1111/biom.13889"
+  topics: [Variable selection, Time-to-event]
+
+- title: "Rejoinder: Estimands and their Estimators for Clinical Trials Impacted by the COVID-19 Pandemic: A Report from the NISS Ingram Olkin Forum Series on Unplanned Clinical Trial Disruptions"
+  authors: "Kelly Van Lancker, Sergey Tarima, Jonathan Bartlett, Madeline Bauer, Bharani Bharani-Dharan, Frank Bretz, Nancy Flournoy, Hege Michiels, Camila Olarte Parra, James L Rosenberger & Suzie Cro"
+  journal: "Statistics in Biopharmaceutical Research"
+  year: 2023
+  section: "2023"
+  doi: "10.1080/19466315.2022.2162958"
+  topics: [Estimands]
+
+- title: "PROMISE: effect of protein supplementation on fat-free mass preservation after bariatric surgery, a randomized double-blind placebo-controlled trial"
+  authors: "Annick Taselaar, Ardel Boes, Ron de Bruin, Martijn Kuijper, Kelly Van Lancker, Erwin van der Harst & René Klaassen"
+  journal: "Trials"
+  year: 2023
+  section: "2023"
+  doi: "10.1186/s13063-023-07654-w"
+  topics: [Applied and education]
+
+- title: "Estimands in health technology assessment: a causal inference perspective"
+  authors: "Kelly Van Lancker, Tat-Thang Vo & Mouna Akacha"
+  journal: "Statistics in Medicine"
+  year: 2022
+  section: "2022"
+  doi: "10.1002/sim.9539"
+  topics: [Estimands]
+
+- title: "Assumption-lean Cox regression"
+  authors: "Stijn Vansteelandt, Oliver Dukes, Kelly Van Lancker & Torben Martinussen"
+  journal: "Journal of the American Statistical Association"
+  year: 2022
+  section: "2022"
+  doi: "10.1080/01621459.2022.2126362"
+  topics: [Time-to-event, Variable selection]
+
+- title: "Estimands and their Estimators for Clinical Trials Impacted by the COVID-19 Pandemic: A Report from the NISS Ingram Olkin Forum Series on Unplanned Clinical Trial Disruptions"
+  authors: "Kelly Van Lancker, Sergey Tarima, Jonathan Bartlett, Madeline Bauer, Bharani Bharani-Dharan, Frank Bretz, Nancy Flournoy, Hege Michiels, Camila Olarte Parra, James L Rosenberger & Suzie Cro"
+  journal: "Statistics in Biopharmaceutical Research"
+  year: 2022
+  section: "2022"
+  note: "Discussion paper"
+  doi: "10.1080/19466315.2022.2094459"
+  preprint: "https://arxiv.org/abs/2202.03531"
+  topics: [Estimands]
+
+- title: "Efficient, Doubly Robust Estimation of the Effect of Dose Switching for Switchers in a Randomised Clinical Trial"
+  authors: "Kelly Van Lancker, An Vandebosch & Stijn Vansteelandt"
+  journal: "Biometrical Journal"
+  year: 2021
+  section: "2021"
+  doi: "10.1002/bimj.202000269"
+  topics: [Estimands]
+
+- title: "Principled Selection of Baseline Covariates to Account for Censoring in Randomized Trials with a Survival Endpoint"
+  authors: "Kelly Van Lancker, Oliver Dukes & Stijn Vansteelandt"
+  journal: "Statistics in Medicine"
+  year: 2021
+  section: "2021"
+  doi: "10.1002/sim.9017"
+  topics: [Covariate adjustment, Variable selection, Time-to-event]
+
+- title: "On identification of the Principal Stratum Effect in Patients Who Would Comply If Treated"
+  authors: "Oliver Dukes, Kelly Van Lancker, Kaspar Rufibach, Björn Bornkamp, Dominik Heinzmann & Marcel Wolbers"
+  journal: "Statistics in Biopharmaceutical Research"
+  year: 2021
+  section: "2021"
+  doi: "10.1080/19466315.2021.1872697"
+  topics: [Estimands]
+
+- title: "Clinical Trials Impacted by the COVID-19 Pandemic: Adaptive Designs to the Rescue?"
+  authors: "Cornelia Ursula Kunz, Silke Jörgens, Frank Bretz, Nigel Stallard, Kelly Van Lancker, Dong Xi, Sarah Zohar, Christoph Gerlinger & Tim Friede"
+  journal: "Statistics in Biopharmaceutical Research"
+  year: 2020
+  section: "2020"
+  doi: "10.1080/19466315.2020.1799857"
+  topics: [Adaptive designs]
+
+- title: "Improving interim decisions in randomized trials by exploiting information on short-term endpoints and prognostic baseline covariates"
+  authors: "Kelly Van Lancker, An Vandebosch & Stijn Vansteelandt"
+  journal: "Pharmaceutical Statistics"
+  year: 2020
+  section: "2020"
+  doi: "10.1002/pst.2014"
+  preprint: "https://arxiv.org/abs/1904.04876"
+  topics: [Adaptive designs, Covariate adjustment]
+
+- title: "Evaluating futility of a binary clinical endpoint using early read-outs"
+  authors: "Kelly Van Lancker, An Vandebosch, Stijn Vansteelandt & Filip De Ridder"
+  journal: "Statistics in Medicine"
+  year: 2019
+  section: "2019"
+  doi: "10.1002/sim.8366"
+  topics: [Adaptive designs]

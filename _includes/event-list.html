@@ -1,0 +1,5 @@
+<ul class="plain">
+{% for e in include.items %}
+	<li>{% if e.link %}<a href="{{ e.link }}">{{ e.title }}</a>{% else %}{{ e.title }}{% endif %}<br><span class="meta">{{ e.where }}, {{ e.date }}</span></li>
+{% endfor %}
+</ul>

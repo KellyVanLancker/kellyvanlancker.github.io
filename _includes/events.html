@@ -1,0 +1,10 @@
+{%- assign upcoming = include.items | where: "upcoming", true %}
+{%- assign recent = include.items | where_exp: "e", "e.upcoming != true" %}
+{%- if upcoming.size > 0 %}
+<h3>Upcoming</h3>
+{% include event-list.html items=upcoming %}
+{%- endif %}
+{%- if recent.size > 0 %}
+<h3>Recent</h3>
+{% include event-list.html items=recent %}
+{%- endif %}

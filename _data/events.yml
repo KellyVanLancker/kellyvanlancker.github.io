@@ -1,0 +1,24 @@
+# Talks and workshops shown on the home page, newest first.
+# "link" is optional (slides, course page, ...).
+# Put "upcoming: true" under an event to list it as upcoming. Remove that line once it is over.
+
+talks:
+  - title: "Invited session “Debiased/double machine learning”"
+    where: "48th Annual Conference of the International Society for Clinical Biostatistics (ISCB), Rotterdam"
+    date: "22–26 August 2027"
+    link: "https://iscb2027.info/program-sponsors/"
+    upcoming: true
+  - title: "Automated, efficient and model-free inference for randomized clinical trials via data-driven covariate adjustment"
+    where: "8th International Symposium on Biopharmaceutical Statistics, Madrid"
+    date: "October 2026"
+  - title: "Covariate Adjustment in Randomized Controlled Trials"
+    where: "Universitat Politècnica de Catalunya, Barcelona"
+    date: "October 2026"
+
+workshops:
+  - title: "Baseline Covariate Adjustment in Randomized Clinical Trials"
+    where: "ISBS short course with Bohdana Ratitch, Madrid"
+    date: "October 2026"
+  - title: "Improving Precision and Power in Randomized Trials by Leveraging Baseline Variables"
+    where: "RISW short course with Josh Betz and Michael Rosenblum, Rockville"
+    date: "September 2026"

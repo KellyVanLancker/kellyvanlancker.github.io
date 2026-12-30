@@ -1,0 +1,9 @@
+<header class="site-nav">
+	<a class="site-name" href="/">Kelly Van Lancker</a>
+	<nav aria-label="Main">
+		<a href="/AboutMe.html"{% if page.url == '/AboutMe.html' %} aria-current="page"{% endif %}>About</a>
+		<a href="/Publications.html"{% if page.url == '/Publications.html' %} aria-current="page"{% endif %}>Papers</a>
+		<a href="/blog/"{% if page.url contains '/blog/' %} aria-current="page"{% endif %}>Blog</a>
+		<a href="/CV.pdf">CV</a>
+	</nav>
+</header>
