@@ -1,73 +1,47 @@
-<!DOCTYPE HTML>
-<!--
-	Story by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Kelly Van Lancker</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
-
-		<!-- Wrapper -->
-			<div id="wrapper" class="divided">
-
-				<section class="wrapper style1 align-center" id="research">
-					<div class="inner">
-						<h2>Publications</h2>
-						<label for="site-search">Search the site:</label>
-<input type="search" id="site-search" name="q">
-
-<button>Search</button>
-						<div class="index align-left">
-
-
-				<!-- Definition List -->
-<section>
-	<header>
-		<h3>Estimands</h3>
-
-	</header>
-	<div class="content">
-		<dl>
-			<dt>
-				<span class="article-metadata li-cite-author"><span>Kelly Van Lancker</span>, <span>Suzie Cro</span></span>(2022).
-				<a href=https://doi.org/10.1080/19466315.2022.2094459>Estimands and their Estimators for Clinical Trials Impacted by the COVID-19 Pandemic: A Report from the NISS Ingram Olkin Forum Series on Unplanned Clinical Trial Disruptions</a>.
-				<em>Statistics in Biopharmaceutical Research</em>.<p>
-				<a href=https://doi.org/10.1080/19466315.2022.2094459 class="button primary small">DOI</a>
-			</dt>
-			<dd>
-				
-			</dd>
-
-			</dl>
-		</div>
-</section>		
-				
-
-
-				<!-- Footer -->
-					<footer class="wrapper style1 align-center">
-						<div class="inner">
-							<p>&copy; Kelly Van Lancker. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
-						</div>
-					</footer>
-
+---
+layout: default
+title: Papers
+description: Search all papers by Kelly Van Lancker by title, co-author, journal, year or topic.
+---
+{%- assign topics = "Covariate adjustment|Adaptive designs|Estimands|Variable selection|Time-to-event|Applied and education" | split: "|" %}
+<section class="wrapper style1">
+	<div class="inner papers">
+		<h1>Papers</h1>
+		<form id="paper-search" role="search" hidden>
+			<label for="q">Search by title, co-author, journal or year</label>
+			<input type="search" id="q" placeholder="For example: estimands, Vansteelandt, Biometrics 2025" autocomplete="off">
+			<div class="topics" role="group" aria-label="Topic">
+				<button type="button" data-topic="" aria-pressed="true">All topics</button>
+				{%- for t in topics %}
+				<button type="button" data-topic="{{ t | slugify }}" aria-pressed="false">{{ t }}</button>
+				{%- endfor %}
 			</div>
+			<p class="count" role="status" id="count"></p>
+		</form>
+		<p id="none" hidden>No papers match your search. <button type="button" class="linklike" id="reset">Show all papers</button></p>
 
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
-</html>
+		{%- assign review = site.data.publications | where: "section", "Under review" | group_by: "section" %}
+		{%- assign rest = site.data.publications | where_exp: "p", "p.section != 'Under review'" | group_by: "section" %}
+		{%- assign groups = review | concat: rest %}
+		{%- for g in groups %}
+		<section class="paper-group">
+			<h2>{{ g.name }}</h2>
+			{%- for p in g.items %}
+			{%- capture url %}{% if p.doi %}https://doi.org/{{ p.doi }}{% elsif p.link %}{{ p.link }}{% elsif p.preprint %}{{ p.preprint }}{% endif %}{% endcapture %}
+			<article class="paper" data-topics="{% for t in p.topics %}{{ t | slugify }} {% endfor %}">
+				<h3>{% if url != "" %}<a href="{{ url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3>
+				<p class="authors">{{ p.authors | replace: "Kelly Van Lancker", "<b>Kelly Van Lancker</b>" }}</p>
+				<p class="meta">{% if p.journal %}<em>{{ p.journal }}</em>{% if p.year %}, {{ p.year }}{% endif %}{% endif %}{% if p.note %}{% if p.journal %} &middot; {% endif %}{{ p.note }}{% endif %}</p>
+				<p class="links">
+					{%- if p.doi %}<a href="https://doi.org/{{ p.doi }}">DOI<span class="sr"> for {{ p.title }}</span></a>{% endif %}
+					{%- if p.link %}<a href="{{ p.link }}">{{ p.link_label | default: "Link" }}</a>{% endif %}
+					{%- if p.preprint %}<a href="{{ p.preprint }}">Preprint</a>{% endif -%}
+					<button type="button" class="linklike cite" hidden data-cite="{{ p.authors | escape }}{% if p.year %} ({{ p.year }}){% endif %}. {{ p.title | escape }}. {% if p.journal %}{{ p.journal | escape }}.{% else %}Under review.{% endif %}{% if url != '' %} {{ url }}{% endif %}">Copy citation</button>
+				</p>
+			</article>
+			{%- endfor %}
+		</section>
+		{%- endfor %}
+	</div>
+</section>
+<script src="/assets/js/papers.js"></script>

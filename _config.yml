@@ -1,0 +1,28 @@
+# Settings for the whole website. GitHub reads this file when it builds the site.
+title: Kelly Van Lancker
+description: >-
+  Personal website of Kelly Van Lancker, statistician at Ghent University and
+  Vrije Universiteit Brussel. Causal inference, covariate adjustment and
+  estimands in randomized clinical trials.
+author: Kelly Van Lancker
+url: https://kellyvanlancker.github.io
+baseurl: ""
+lang: en
+timezone: Europe/Brussels
+future: true
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      permalink: /blog/:year/:title/
+
+exclude:
+  - README.md
+  - assets/sass

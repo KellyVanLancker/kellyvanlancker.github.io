@@ -1,142 +1,104 @@
-<!DOCTYPE HTML>
-<!--
-	Story by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Kelly Van Lancker</title>
-		<meta charset="utf-8" />
-		<meta name="description" content="Personal website Kelly Van Lancker">
-  		<meta name="keywords" content="Kelly Van Lancker, statistics, causal inference, clinical trials, covariate adjustment">
- 		 <meta name="author" content="Kelly Van Lancker">
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-		<meta name="google-site-verification" content="-A9sCUsJWqfOvIIJx1DlX5FOd_jZTclWYhJmc6lrQY8" />
-	</head>
-	<body class="is-preload">
+---
+layout: default
+---
+			<section class="banner style1 orient-left content-align-left image-position-right fullscreen onload-image-fade-in onload-content-fade-right">
+				<div class="content">
+					<h1>Kelly Van Lancker</h1>
+					<h2>Assistant Professor of Statistics</h2>
+					<p class="major">Department of Mathematics, Computer Science and Statistics, Ghent University<br>Department of Mathematics and Data Science, Vrije Universiteit Brussel</p>
+					<ul class="actions">
+						<li><a href="/Publications.html" class="button primary">Find my papers</a></li>
+						<li><a href="#research" class="button smooth-scroll-middle">My research</a></li>
+					</ul>
+					<p class="socials">
+						<a href="mailto:kelly.vanlancker@ugent.be" class="icon style2 fa-envelope"><span class="label">Email</span></a>
+						<a href="https://scholar.google.com/citations?user=hvV48joAAAAJ&amp;hl=en" class="icon solid style2 fa-graduation-cap"><span class="label">Google Scholar</span></a>
+						<a href="https://orcid.org/0000-0003-3458-3788" class="icon brands style2 fa-orcid"><span class="label">ORCID</span></a>
+						<a href="https://github.com/kelvlanc" class="icon brands style2 fa-github"><span class="label">GitHub</span></a>
+						<a href="https://www.linkedin.com/in/kellyvanlancker/" class="icon brands style2 fa-linkedin-in"><span class="label">LinkedIn</span></a>
+						<a href="https://twitter.com/KellyVanLancker" class="icon brands style2 fa-twitter"><span class="label">Twitter</span></a>
+					</p>
+				</div>
+				<div class="image">
+					<img src="/images/kvanlancker.jpg" alt="Kelly Van Lancker in Florence" />
+				</div>
+			</section>
 
-		<!-- Wrapper -->
-			<div id="wrapper" class="divided">
+			<section class="spotlight style1 orient-right content-align-left image-position-center onscroll-image-fade-in" id="first">
+				<div class="content">
+					<h2>About me</h2>
+					<p>I'm a statistician at Ghent University and Vrije Universiteit Brussel (Belgium). My research focuses on more accurate and faster decision-making in randomized clinical trials by making optimal use of the available data.</p>
+					<ul class="actions stacked">
+						<li><a href="/AboutMe.html" class="button">Learn more</a></li>
+					</ul>
+				</div>
+				<div class="image">
+					<img src="/images/MagicGardens.jpg" alt="" />
+				</div>
+			</section>
 
-				<!-- One -->
-					<section class="banner style1 orient-left content-align-left image-position-right fullscreen onload-image-fade-in onload-content-fade-right">
-						<div class="content">
-							<a href="#first" class="button big wide smooth-scroll-middle">About me</a>
-							<a href="#research" class="button big wide smooth-scroll-middle">My Research</a>
-							<a href="CV.pdf" class="button">CV</a>
-							<p style="margin-bottom: 2cm;"></p>
-							<h1>Kelly Van Lancker</h1>
-							<h2>Postdoctoral Researcher</h2>
-							<p class="major">Department of Applied Mathematics, Computer Science and Statistics<br>Ghent University</p>
-							<a href="https://twitter.com/KellyVanLancker" class="icon brands style2 fa-twitter"><span class="label">Twitter</span></a>
-							<a href="https://www.linkedin.com/in/kellyvanlancker/" class="icon brands style2 fa-linkedin-in"><span class="label">LinkedIn</span></a>
-							<a href="https://github.com/kelvlanc"><i class="icon brands style2 fa-github" ></i></a>
-							<a href= "mailto: kelly.vanlancker@ugent.be" class="icon style2 fa-envelope"><span class="label">Email</span></a>
-						</div>
-						<div class="image">
-							<img src="images/kvanlancker.jpg" alt="" />
-						</div>
-					</section>
+			<section class="wrapper style1">
+				<div class="inner columns">
+					<div>
+						<h2>Latest papers</h2>
+						<ul class="plain">
+						{% for p in site.data.publications limit: 4 %}
+							<li>{% if p.doi %}<a href="https://doi.org/{{ p.doi }}">{{ p.title }}</a>{% elsif p.link %}<a href="{{ p.link }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}<br><span class="meta">{{ p.journal }}, {{ p.year }}</span></li>
+						{% endfor %}
+						</ul>
+						<p><a href="/Publications.html" class="button small">All papers</a></p>
+					</div>
+					<div>
+						<h2>From the blog</h2>
+						<ul class="plain">
+						{% for post in site.posts limit: 4 %}
+							<li><a href="{{ post.url }}">{{ post.title }}</a><br><span class="meta">{{ post.date | date: "%-d %B %Y" }}</span></li>
+						{% else %}
+							<li>The first post is on its way.</li>
+						{% endfor %}
+						</ul>
+						<p><a href="/blog/" class="button small">All posts</a></p>
+					</div>
+				</div>
+			</section>
 
-				<!-- Two -->
-					<section class="spotlight style1 orient-right content-align-left image-position-center onscroll-image-fade-in" id="first">
-						<div class="content">
-							<h2>About me</h2>
-							<p> I'm a postdoctoral researcher at Ghent Unversity (Belgium). My research focuses on more accurate and faster decision-making in randomized clinical trials by making optimal use of the available data. </p>
-							<ul class="actions stacked">
-								<li><a href="AboutMe.html" class="button">Learn More</a></li>
-							</ul>
-						</div>
-						<div class="image">
-							<img src="images/MagicGardens.jpg" alt="" />
-						</div>
+			<section class="wrapper style1">
+				<div class="inner columns">
+					<div>
+						<h2>Recent and upcoming talks</h2>
+						{% include events.html items=site.data.events.talks %}
+					</div>
+					<div>
+						<h2>Recent and upcoming workshops</h2>
+						{% include events.html items=site.data.events.workshops %}
+					</div>
+				</div>
+			</section>
 
-						
-					</section>
-
-															<!-- Three -->
-															<section class="spotlight style1 orient-left content-align-left image-position-center onscroll-image-fade-in">
-																<div class="content">
-																	<h2>Recent and future talks</h2>
-																	<li><a href="S50_06SEP23_Kelly_VanLancker.pdf">CEN 2023 Conference (3rd - 7th September, 2023)</a></li>
-																	<p></p>
-																</div>
-																<div class="content">
-																	<h2>Recent and future workshops</h2>
-																	<li><a href="https://github.com/kelvlanc/PSI2023-Covariate-Adjustment">PSI 2023 Conference (11th - 14th June, 2023)</a></li>
-																	<li><a href="https://cen2023.github.io/home/courses.html">CEN 2023 Conference (3rd - 7th September, 2023)</a></li>
-																	<li><a href="https://ww2.amstat.org/meetings/biop/2023/shortcourses.cfm">ASA Biopharmaceutical Section Workshop (3rd - 7th September, 2023)</a></li>
-																	<p></p>
-																</div>
-															</section>
-
-					
-				
-				<!-- Five -->
-				<section class="wrapper style1 align-center" id="research">
-					<div class="inner">
-						<h2>My research</h2>
-						<p>My research focuses on developing innovative designs and analytical techniques for drawing causal inferences in health sciences. I mainly focus on the following topics:</p>
+			<section class="wrapper style1 align-center" id="research">
+				<div class="inner">
+					<h2>My research</h2>
+					<p>My research focuses on developing innovative designs and analytical techniques for drawing causal inferences in health sciences. I mainly focus on the following topics:</p>
 					<div class="index align-left">
-
-
-				<!-- Definition List -->
-<section>
-	<header>
-		<h3>Research topics</h3>
-	</header>
-	<div class="content">
-		<dl>
-			<dt>Covariate Adjustment in Clinical Trials</dt>
-			<dd>
-				<p>Adjusting for baseline variables to gain efficiency when estimating marginal treatment effect</p>
-			</dd>
-			<dt>Complex Designs in Clinical Trials</dt>
-			<dd>
-				<p>Group sequential and adaptive designs</p>
-			</dd>
-			<dt>Estimands</dt>
-			<dd>
-				<p>Projects related to the ICH E9 (R1) addendum</p>
-			</dd>
-			<dt>Variable Selection</dt>
-			<dd>
-				<p>Drawing valid inference after use of data-driven variable selection procedures</p>
-			</dd>
-			<dt>Pragmatic Trials</dt>
-			<dd>
-				<p>Developing a data-informed causal expert system for personalized treatment recommendations</p>
-			</dd>
-
-			</dl>
-		</div>
-</section>		
-
-
-
-
-
-
-				<!-- Footer -->
-					<footer class="wrapper style1 align-center">
-						<div class="inner">
-							<p>&copy; Kelly Van Lancker. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
-						</div>
-					</footer>
-
-			</div>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
-</html>
+						<section>
+							<header>
+								<h3>Research topics</h3>
+							</header>
+							<div class="content">
+								<dl>
+									<dt><a href="/Publications.html#covariate-adjustment">Covariate Adjustment in Clinical Trials</a></dt>
+									<dd><p>Adjusting for baseline variables to gain efficiency when estimating marginal treatment effects</p></dd>
+									<dt><a href="/Publications.html#adaptive-designs">Complex Designs in Clinical Trials</a></dt>
+									<dd><p>Group sequential and adaptive designs</p></dd>
+									<dt><a href="/Publications.html#estimands">Estimands</a></dt>
+									<dd><p>Projects related to the ICH E9 (R1) addendum</p></dd>
+									<dt><a href="/Publications.html#variable-selection">Variable Selection</a></dt>
+									<dd><p>Drawing valid inference after use of data-driven variable selection procedures</p></dd>
+									<dt>Pragmatic Trials</dt>
+									<dd><p>Developing a data-informed causal expert system for personalized treatment recommendations</p></dd>
+								</dl>
+							</div>
+						</section>
+					</div>
+				</div>
+			</section>
