@@ -1,0 +1,47 @@
+<!DOCTYPE HTML>
+<!--
+	Story by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html lang="{{ site.lang }}">
+	<head>
+		{%- assign desc = page.description | default: page.excerpt | default: site.description | strip_html | strip_newlines | strip | truncate: 200 %}
+		<title>{% if page.title %}{{ page.title | escape }} | {% endif %}{{ site.title }}</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="{{ desc | escape }}" />
+		<meta name="author" content="{{ site.author }}" />
+		<meta property="og:title" content="{{ page.title | default: site.title | escape }}" />
+		<meta property="og:description" content="{{ desc | escape }}" />
+		<meta property="og:url" content="{{ page.url | replace: 'index.html', '' | absolute_url }}" />
+		<meta property="og:image" content="{{ '/images/kvanlancker.jpg' | absolute_url }}" />
+		<link rel="canonical" href="{{ page.url | replace: 'index.html', '' | absolute_url }}" />
+		<link rel="alternate" type="application/atom+xml" title="{{ site.title }}: blog" href="/feed.xml" />
+		<link rel="stylesheet" href="/assets/css/main.css" />
+		<link rel="stylesheet" href="/assets/css/site.css" />
+		<noscript><link rel="stylesheet" href="/assets/css/noscript.css" /></noscript>
+		<meta name="google-site-verification" content="-A9sCUsJWqfOvIIJx1DlX5FOd_jZTclWYhJmc6lrQY8" />
+		{%- if page.math %}
+		<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+		{%- endif %}
+	</head>
+	<body class="is-preload">
+		{% include nav.html %}
+		<div id="wrapper" class="divided">
+{{ content }}
+			<footer class="wrapper style1 align-center">
+				<div class="inner">
+					<p>&copy; Kelly Van Lancker. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
+				</div>
+			</footer>
+		</div>
+		<script src="/assets/js/jquery.min.js"></script>
+		<script src="/assets/js/jquery.scrollex.min.js"></script>
+		<script src="/assets/js/jquery.scrolly.min.js"></script>
+		<script src="/assets/js/browser.min.js"></script>
+		<script src="/assets/js/breakpoints.min.js"></script>
+		<script src="/assets/js/util.js"></script>
+		<script src="/assets/js/main.js"></script>
+	</body>
+</html>
